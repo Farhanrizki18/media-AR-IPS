@@ -1,0 +1,10 @@
+MEDIA AR 1402 – PENGEMBANGAN IPS
+1. Ekstrak seluruh ZIP ke satu folder. Jangan pisahkan marker.patt dan marker.png dari HTML.
+2. Cetak marker.png berukuran 10 x 10 cm (jangan potong tepi putih), atau tampilkan pada layar perangkat lain.
+3. Untuk kamera laptop: buka terminal di folder ini, jalankan python -m http.server 8000 (Python 3 diperlukan), lalu buka http://localhost:8000/AR_Kelas6.html atau http://localhost:8000/AR_Kelas2.html di Chrome/Edge.
+4. Untuk HP: unggah seluruh isi folder ke hosting statis HTTPS (misalnya GitHub Pages) dan buka alamat HTML melalui Chrome/Safari. HTTP alamat IP LAN biasa tidak cukup untuk izin kamera.
+5. Pilih topik, klik Aktifkan AR, izinkan kamera, arahkan ke marker pada jarak 20–50 cm, pencahayaan cukup. Ganti topik dari menu.
+6. Internet diperlukan untuk memuat A-Frame dan AR.js dari CDN. Jika AR gagal, gunakan mode baca sebelum menekan tombol AR atau muat ulang halaman.
+7. Penggunaan oleh siswa harus didampingi guru. Kamera hanya digunakan untuk pemindaian; jangan arahkan ke wajah, informasi pribadi, atau dokumen. Kode tidak menyimpan/mengirim rekaman kamera.
+8. Prototipe berbasis marker; uji kamera/kompatibilitas perangkat belum dilakukan. Model adalah ilustrasi sederhana, bukan replika arkeologis.
+Dokumentasi: https://ar-js-org.github.io/AR.js-Docs/marker-based/
